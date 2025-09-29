@@ -1,41 +1,75 @@
-### Yeonhyuk's Github
-(Outdated)
+# Yeonhuk's Github
 
-<h3 align="center">🛠 Tech Stack 🛠</h3>
+## Backend
+<div style="display: flex; flex-wrap: wrap; gap: 5px;">
+<img src="https://img.shields.io/badge/Spring(Boot)-009639?style=flat&logo=Spring&logoColor=white"/>
+<img src="https://img.shields.io/badge/NestJS-000000?style=flat&logo=NestJS&logoColor=red"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=Flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
+</div>
 
-<p align="center"> Techs that I've used at least once </p>
+## Dev-Ops
+<div style="display: flex; flex-wrap: wrap; gap: 5px;">
+<img src="https://img.shields.io/badge/AWS-333664?style=flat&logo=amazon&logoColor=white"/>
+<img src="https://img.shields.io/badge/NGINX-009639?style=flat&logo=NGINX&logoColor=white"/>
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3766AB?style=flat&logo=Python&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=Java&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=C%2B%2B&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=C&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/C Sharp-239120?style=flat&logo=C-Sharp&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=HTML5&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/Javascript-ffb13b?style=flat&logo=javascript&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white"/></a>&nbsp 
-  <br>
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=Flask&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/Mysql-E6B91E?style=flat&logo=MySql&logoColor=black"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/AWS-333664?style=flat&logo=amazon-aws&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/Unity-000000?style=flat&logo=Unity&logoColor=white"/></a>&nbsp
-  <img src="https://img.shields.io/badge/NGINX-009639?style=flat&logo=NGINX&logoColor=white"/></a>&nbsp
-  <img src="https://img.shields.io/badge/Tensorflow-FF6F00?style=flat&logo=Tensorflow&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=React&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/Numpy-013243?style=flat&logo=NumPy&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=Selenium&logoColor=white"/></a>&nbsp 
-  <br>
-  <img src="https://img.shields.io/badge/IntelliJ IDEA-000000?style=flat&logo=IntelliJ-IDEA&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/PyCharm-000000?style=flat&logo=PyCharm&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/CLion-000000?style=flat&logo=Clion&logoColor=white"/></a>&nbsp 
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=Git&logoColor=white"/></a>&nbsp 
-</p>
+## Database
+<div style="display: flex; flex-wrap: wrap; gap: 5px;">
+<img src="https://img.shields.io/badge/Mysql-ffb13b?style=flat&logo=MySql&logoColor=blue"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=PostgreSQL&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=Redis&logoColor=white"/>
+</div>
 
-<p align="center">
-  <a href="mailto:brankein13@gm.gist.ac.kr"><img src="https://img.shields.io/badge/Mail-0078D4?style=flat&logo=Microsoft-Outlook&logoColor=white&link=brankein13@gm.gist.ac.kr"/></a>
-</p>
+## Frontend
+<div style="display: flex; flex-wrap: wrap; gap: 5px;">
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=React&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=HTML5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white"/>
+</div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BranKein&show_icons=true&hide_border=False"/>
-</p>
+## Robotics
+<div style="display: flex; flex-wrap: wrap; gap: 5px;">
+<img src="https://img.shields.io/badge/ROS1-black?style=flat&logo=ros"/>
+<img src="https://img.shields.io/badge/ROS2-black?style=flat&logo=ros"/>
+</div>
+
+## Crypto-related
+<div style="display: flex; flex-wrap: wrap; gap: 5px;">
+<img src="https://img.shields.io/badge/PnC-4B32C3?style=flat&logo=security&logoColor=white"/>
+<img src="https://img.shields.io/badge/ISO15118--2-0066CC?style=flat&logo=iso&logoColor=white"/>
+<img src="https://img.shields.io/badge/PKI-00599C?style=flat&logo=letsencrypt&logoColor=white"/>
+</div>
+
+## AI / Data Analysis
+<div style="display: flex; flex-wrap: wrap; gap: 5px;">
+<img src="https://img.shields.io/badge/Tensorflow-FF6F00?style=flat&logo=Tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Numpy-013243?style=flat&logo=NumPy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/>
+</div>
+
+## Programming Language
+<div style="display: flex; flex-wrap: wrap; gap: 5px;">
+<img src="https://img.shields.io/badge/Python-3766AB?style=flat&logo=Python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-007396?style=flat&logo=Java&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=C%2B%2B&logoColor=white"/>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=C&logoColor=white"/>
+<img src="https://img.shields.io/badge/Javascript-ffb13b?style=flat&logo=javascript&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=TypeScript&logoColor=white"/>
+</div>
+
+## Language
+<div style="display: flex; flex-wrap: wrap; gap: 5px;">
+<img src="https://img.shields.io/badge/Korean-Native-CD2E3A?style=flat"/>
+<img src="https://img.shields.io/badge/English-Fluent-0052CC?style=flat"/>
+<img src="https://img.shields.io/badge/Japanese-Conversational-BC002D?style=flat"/>
+</div>
+
+---
+
+## Contact
+<div style="display: flex; flex-wrap: wrap; gap: 5px;">
+<a href="https://www.linkedin.com/in/yhkim13"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=flat&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:brankein13@gm.gist.ac.kr"><img src="https://img.shields.io/badge/Mail-0078D4?style=flat&logo=Microsoft-Outlook&logoColor=white"/></a>
+</div>
